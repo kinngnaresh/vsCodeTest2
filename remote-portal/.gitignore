@@ -1,0 +1,8 @@
+# Portal runtime data - never commit
+data/
+backups/
+*.sqlite
+*.key
+*.pub
+__pycache__/
+*.pyc
