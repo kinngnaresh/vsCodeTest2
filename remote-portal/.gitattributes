@@ -1,0 +1,6 @@
+# These files are deployed to a Linux VPS - keep LF line endings
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+logo.png binary
+logo.ico binary
